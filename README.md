@@ -4,7 +4,7 @@
 
 A self-hosted holiday ICS feed service — pick a country and region, get a subscribable calendar URL.
 
-**[Try the hosted version](#)** — no setup required.
+**[Try the hosted version](https://projects.samir.cx/Better-Calendar-Holidays)** — no setup required.
 
 [Why](#why) • [Features](#features) • [Tech Stack](#tech-stack) • [Installation](#installation) • [Usage](#usage) • [Limitations](#limitations) • [Roadmap](#roadmap)
 
